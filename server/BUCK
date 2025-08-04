@@ -6,6 +6,7 @@ rust_binary(
         "//third-party/rust:gix-protocol",
         "//third-party/rust:gix-transport",
         "//third-party/rust:gix-url",
+        "//third-party/rust:gix-packetline",
         "//third-party/rust:tokio",
         "//third-party/rust:tracing",
         "//third-party/rust:tracing-subscriber",
@@ -14,5 +15,6 @@ rust_binary(
         "//third-party/rust:hyper",
         "//third-party/rust:hyper-util",
         "//third-party/rust:http-body-util",
+        "//third-party/rust:askama",
     ],
 )
