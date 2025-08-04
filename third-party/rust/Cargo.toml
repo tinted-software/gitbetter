@@ -1,0 +1,22 @@
+[package]
+name = "rust-third-party"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "dummy"
+path = "dummy.rs"
+
+[dependencies]
+gix-protocol = { path = "gitoxide/gix-protocol", features = ["async-client", "handshake", "fetch"] }
+gix-transport = { path = "gitoxide/gix-transport", features = ["async-client"] }
+gix-url = { path = "gitoxide/gix-url" }
+tokio = { version = "1.47.1", features = ["full"] }
+tracing = "0.1.41"
+tracing-subscriber = "0.3.19"
+rustls-graviola = "0.2.1"
+rustls = { version = "0.23.31", default-features = false, features = ["zlib", "tls12", "std", "custom-provider"] }
+hyper = { version = "1.6.0", default-features = false, features = ["http2", "server", "client" ] }
+hyper-util = { version = "0.1.16", features = ["tokio", "server"] }
+http-body-util = "0.1.3"

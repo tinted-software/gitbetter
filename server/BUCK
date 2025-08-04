@@ -1,0 +1,18 @@
+rust_binary(
+    name = "gitbetter_server",
+    srcs = ["main.rs"],
+    edition = "2024",
+    deps = [
+        "//third-party/rust:gix-protocol",
+        "//third-party/rust:gix-transport",
+        "//third-party/rust:gix-url",
+        "//third-party/rust:tokio",
+        "//third-party/rust:tracing",
+        "//third-party/rust:tracing-subscriber",
+        "//third-party/rust:rustls",
+        "//third-party/rust:rustls-graviola",
+        "//third-party/rust:hyper",
+        "//third-party/rust:hyper-util",
+        "//third-party/rust:http-body-util",
+    ],
+)
